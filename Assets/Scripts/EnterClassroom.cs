@@ -6,22 +6,23 @@ public class EnterClassroom : MonoBehaviour
 {
     public string sceneName;
     private bool isPlayerTouching = false;
-    public GameObject popupText;
-    public TMP_Text myText;
 
-    void Start()
-    {
-        myText.text = "E to Enter";
-        if (popupText != null)
-        {
-            popupText.SetActive(false);
-        }
-    }
+    //static variables between scenes
+    public static Vector3 savedPlayerPosition;
+    public static bool hasSavedPosition;
+
+    private GameObject playerObj;
 
     void Update()
     {
         if (isPlayerTouching && Input.GetKeyDown(KeyCode.E))
         {
+            if (playerObj != null)
+            {
+                savedPlayerPosition = playerObj.transform.position;
+                hasSavedPosition = true;
+            }
+
             SceneManager.LoadScene(sceneName);
         }
     }
@@ -31,7 +32,7 @@ public class EnterClassroom : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             isPlayerTouching = true;
-            popupText.SetActive(true);
+            playerObj = other.gameObject;
         }
     }
 
@@ -40,7 +41,7 @@ public class EnterClassroom : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             isPlayerTouching = false;
-            popupText.SetActive(false);
+            playerObj = null;
         }
         
     }

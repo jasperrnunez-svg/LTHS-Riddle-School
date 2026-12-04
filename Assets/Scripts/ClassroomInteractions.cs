@@ -3,7 +3,7 @@ using UnityEngine;
 public class ClassroomInteractions : MonoBehaviour 
 { 
     private int counter = 0; 
-    public float test;
+    //public float test;
 
     private void OnMouseDown() 
     { 
