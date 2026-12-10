@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.EventSystems;
+using UnityEngine.EventSystems; // Required for pointer events
 
 [RequireComponent(typeof(Animator), typeof(Collider2D))]
 public class BackpackAnimScript : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
