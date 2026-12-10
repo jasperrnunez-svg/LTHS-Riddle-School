@@ -14,6 +14,16 @@ public class TopDownMovement :MonoBehaviour
     void Start ()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        //check if returning to classroom
+        if (EnterClassroom.hasSavedPosition)
+        {
+            transform.position = EnterClassroom.savedPlayerPosition;
+
+            //reset it so starting a fresh game doesnt teleport
+            EnterClassroom.hasSavedPosition = false;
+        }
+
     }
 
     void Update ()
