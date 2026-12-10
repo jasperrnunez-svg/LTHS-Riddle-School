@@ -146,7 +146,7 @@ Transform:
   m_GameObject: {fileID: 32287536}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.19, y: 1.37, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -118158,7 +118158,7 @@ Transform:
   m_GameObject: {fileID: 557694675}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -617.34, y: -217.41, z: 0}
+  m_LocalPosition: {x: -617.34, y: -218.8, z: 0}
   m_LocalScale: {x: 1.2195681, y: 1.2195681, z: 1.2195681}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -118271,6 +118271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a7ed6f756e27548bf6628d24706395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProxiimityText
+  popupText: {fileID: 0}
 --- !u!61 &580499344
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -118568,8 +118569,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sceneName: Classroom
-  popupText: {fileID: 901577131}
-  myText: {fileID: 901577133}
 --- !u!23 &901219041
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -118639,6 +118638,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a7ed6f756e27548bf6628d24706395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProxiimityText
+  popupText: {fileID: 0}
 --- !u!1 &901577131
 GameObject:
   m_ObjectHideFlags: 0
@@ -119334,8 +119334,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sceneName: Classroom
-  popupText: {fileID: 970569343}
-  myText: {fileID: 970569345}
 --- !u!23 &1207532142
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -119420,6 +119418,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a7ed6f756e27548bf6628d24706395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProxiimityText
+  popupText: {fileID: 0}
 --- !u!1 &1220502935
 GameObject:
   m_ObjectHideFlags: 0
@@ -119810,7 +119809,7 @@ Transform:
   m_GameObject: {fileID: 1482308857}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -502.2, y: -227.41, z: 0}
+  m_LocalPosition: {x: -502.52, y: -228.77, z: 0}
   m_LocalScale: {x: 1.2195681, y: 1.2195681, z: 1.2195681}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -119993,7 +119992,7 @@ Transform:
   m_GameObject: {fileID: 1621278744}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -547.89, y: -238.412, z: 0}
+  m_LocalPosition: {x: -547.89, y: -239.78, z: 0}
   m_LocalScale: {x: 1.2195681, y: 1.2195681, z: 1.2195681}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -120156,8 +120155,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   sceneName: Classroom
-  popupText: {fileID: 1454686524}
-  myText: {fileID: 1454686526}
 --- !u!23 &1718351728
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -120227,6 +120224,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a7ed6f756e27548bf6628d24706395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProxiimityText
+  popupText: {fileID: 0}
 --- !u!1 &1723745308
 GameObject:
   m_ObjectHideFlags: 0
@@ -120378,6 +120376,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a7ed6f756e27548bf6628d24706395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProxiimityText
+  popupText: {fileID: 0}
 --- !u!114 &1723745315
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -120417,7 +120416,7 @@ Transform:
   m_GameObject: {fileID: 2078733219}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -587.318, y: -254.407, z: 0}
+  m_LocalPosition: {x: -587.318, y: -255.78, z: 0}
   m_LocalScale: {x: 1.2195681, y: 1.2195681, z: 1.2195681}
   m_ConstrainProportionsScale: 0
   m_Children:
